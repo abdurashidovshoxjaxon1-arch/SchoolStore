@@ -1,0 +1,23 @@
+RASM O'ZGARTIRISH (3 usul)
+==========================
+
+USUL 1 — Eng oson (saytda):
+  1) Saytni oching
+  2) O'ng pastgi 🖼️ tugmani bosing
+  3) Mahsulot ID ni yozing (masalan 1)
+  4) Rasm URL yoki kompyuterdan fayl tanlang
+  5) Saqlash
+
+USUL 2 — images/ papka:
+  1) Rasmni images/ ichiga qo'ying, masalan: images/1.jpg
+  2) script.js da PRODUCT_IMAGES ichida:
+       1: "images/1.jpg",
+  3) Yoki PRODUCTS massivida:
+       { id:1, ..., image: "images/1.jpg" }
+
+USUL 3 — Brauzer konsoli (F12):
+  setProductImage(1, "images/ryukzak.jpg")
+  setProductImage(2, "https://example.com/sumka.jpg")
+
+Eslatma: lokal fayl (images/...) uchun saytni
+python3 -m http.server orqali oching (file:// ishlamasligi mumkin).

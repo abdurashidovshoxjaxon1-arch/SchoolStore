@@ -1,0 +1,53 @@
+{
+  "name": "SchoolStore - Maktab do'koni",
+  "short_name": "SchoolStore",
+  "description": "Maktab buyumlari, ryukzak, daftar, ruchka va barcha maktab jihozlari. Telegram orqali buyurtma.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "lang": "uz",
+  "categories": ["shopping", "education"],
+  "icons": [
+    {
+      "src": "icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mahsulotlar",
+      "short_name": "Mahsulotlar",
+      "url": "./index.html#products",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Telegram bot",
+      "short_name": "Bot",
+      "url": "https://t.me/SchoolStore1bot",
+      "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
